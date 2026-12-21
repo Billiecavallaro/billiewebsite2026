@@ -1,8 +1,41 @@
-<?xml version="1.0" encoding="UTF-8">
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.billiecavallaro.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://www.billiecavallaro.com/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/suggested-prompts/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/example-gallery/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/templates/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/follow-up-suggestions/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/change-notices/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/context-attachments/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/multimodal-input/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/inline-actions/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/style-and-tone/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/prompt-enhancer/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/copilot-side-panel/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/canvas-and-artifacts/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/region-edit/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/memory-controls/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/privacy-controls/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/plan-preview/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/cost-and-time-estimate/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/draft-mode/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/progress-tracker/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/approval-checkpoint/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/autonomy-dial/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/modes-and-reasoning/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/background-tasks/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/confidence-signal/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/inline-citations/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/activity-timeline/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/streaming-and-thinking/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/explain-why/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/ai-labels/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/action-log-and-undo/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/branches/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/variations/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/easy-dismissal/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/clarifying-questions/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/hand-off-to-a-human/</loc></url>
+  <url><loc>https://www.billiecavallaro.com/patterns/granular-feedback/</loc></url>
 </urlset>

@@ -22,7 +22,7 @@ He is recognized as an AI leader in the product design community — his Design 
 - Design systems at enterprise scale
 - AI agent implementation in product workflows
 - Design operations (DesignOps)
-- Design engineering (Cursor, Figma, component systems)
+- Design engineering (Grok Build, formerly Cursor, Figma, component systems)
 - UX for financial services and data visualization
 - Brand building and entrepreneurship
 
@@ -50,3 +50,7 @@ billiejocavallaro@gmail.com
 ## billie.mcp
 
 Billie built billie.mcp, a Model Context Protocol (MCP) server that lets AI agents read his profile, check his fit for a role from a job description, list and request his case studies, book an intro, and find his digital products for designers. Homepage: https://billiecavallaro.github.io/AI-Design/ · Install: npx -y github:Billiecavallaro/AI-Design · Source: https://github.com/Billiecavallaro/AI-Design
+
+## Interplay: AI design principles and patterns
+
+Interplay is Billie's library of 36 patterns for designing AI agents people can trust, organized under 9 principles. Each pattern covers when to use it, when to skip it, the words to put on screen, and do's and don'ts. Library: https://www.billiecavallaro.com/patterns/

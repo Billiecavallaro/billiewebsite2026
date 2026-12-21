@@ -578,3 +578,24 @@ footer {
    the page on phones, which made mobile browsers zoom out and shift left. */
 html, body { overflow-x: clip; }
 @supports not (overflow-x: clip) { html, body { overflow-x: hidden; } }
+
+/* AI patterns */
+.pt-split { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
+.hl { color: inherit; background: linear-gradient(transparent 12%, #e1e000 12%, #e1e000 90%, transparent 90%); padding: 0 0.12em; margin: 0 -0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.pt-intro { margin-top: 14px; max-width: 52ch; color: var(--body); font-size: clamp(15px, 0.3vw + 14px, 18px); }
+.pt-more { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; color: var(--muted); font-size: 15px; }
+.pt-demo { display: block; background: var(--card); border: 1px solid var(--hairline); border-radius: 8px; padding: 20px; box-shadow: 0 8px 20px -10px rgba(33,31,28,0.10); cursor: url('../images/cursor-pencil.png') 2 32, pointer; }
+.pt-demo:hover { border-color: var(--muted-soft); box-shadow: 0 16px 28px -10px rgba(33,31,28,0.16); }
+.pt-demo:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.pt-cap { display: block; margin-top: 14px; padding: 14px 12px 0; border-top: 1px solid var(--hairline); font-size: 14px; color: var(--body); }
+.pt-cap b { display: block; color: var(--ink); }
+@keyframes ptSpin { to { transform: rotate(360deg); } }
+.pt-steps { list-style: none; display: flex; flex-direction: column; gap: 4px; font-size: clamp(14px, 0.4vw + 12px, 18px); }
+.pt-steps li { display: flex; align-items: center; gap: 12px; padding: 9px 12px; border-radius: 6px; color: var(--muted); transition: background 0.3s, color 0.3s; }
+.pt-steps li::before { content: ''; flex: none; width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--muted-soft); display: grid; place-items: center; font-size: 12px; line-height: 1; }
+.pt-steps .is-done { color: var(--ink); }
+.pt-steps .is-done::before { content: '✓'; background: var(--ink); border-color: var(--ink); color: #fff; }
+.pt-steps .is-now { color: var(--ink); font-weight: 600; background: #e1e000; }
+.pt-steps .is-now::before { border-color: var(--ink); border-right-color: transparent; animation: ptSpin 1s linear infinite; }
+@media (max-width: 1024px) { .pt-split { grid-template-columns: 1fr; gap: 32px; } }
+@media (prefers-reduced-motion: reduce) { .pt-steps .is-now::before { animation: none; } }

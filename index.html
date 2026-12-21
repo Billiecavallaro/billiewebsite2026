@@ -162,6 +162,7 @@
     <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     <div class="nav-links" id="navLinks">
       <a href="#about">About</a>
+      <a href="#patterns">Patterns</a>
       <a href="#work">Work</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
@@ -356,6 +357,26 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="patterns" class="section">
+    <div class="container pt-split">
+      <div>
+        <p class="eyebrow" data-reveal>AI Patterns &amp; Principles</p>
+        <h2 class="section-title" data-reveal>I'm building a library of <mark class="hl">AI patterns</mark> and principles.</h2>
+        <p class="pt-intro" data-reveal>It's how I help teams design AI that people can trust. I use it with the project teams I lead and the products I work on, at work and beyond.</p>
+        <p class="pt-more" data-reveal><a class="btn-primary" href="/patterns/">Explore the library →</a><span>36 patterns, 9 principles</span></p>
+      </div>
+      <a class="pt-demo" href="/patterns/activity-timeline/" data-reveal style="transition-delay:0.1s;">
+        <ol class="pt-steps" id="ptSteps" aria-hidden="true">
+          <li class="is-done">Checking your documents</li>
+          <li class="is-now">Verifying the payment</li>
+          <li>Building your report</li>
+          <li>Ready for you to review</li>
+        </ol>
+        <span class="pt-cap"><b>Activity timeline</b> One pattern from the library: show people what the AI is doing.</span>
+      </a>
     </div>
   </section>
 
@@ -607,6 +628,18 @@
       } else { fallbackCopy(email); done(); }
     });
   }
+
+  // AI patterns: walk the timeline one step at a time while it's on screen.
+  (function () {
+    var list = document.getElementById('ptSteps');
+    if (!list || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var steps = list.children, n = 1, timer;
+    function tick() {
+      n = (n + 1) % (steps.length + 2);
+      for (var i = 0; i < steps.length; i++) steps[i].className = i < n || n >= steps.length - 1 ? 'is-done' : i === n ? 'is-now' : '';
+    }
+    new IntersectionObserver(function (e) { clearInterval(timer); if (e[0].isIntersecting) timer = setInterval(tick, 1500); }).observe(list);
+  })();
 </script>
 
 </body>
